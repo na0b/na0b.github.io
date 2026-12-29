@@ -25,6 +25,8 @@ ul{list-style:none;margin:0;padding:0}
 .papers li{padding:13px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px}
 .papers b{font-weight:600;display:block}
 .papers span,.small{color:var(--soft);font-size:15px}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px 24px}
+.people span{display:block;color:var(--soft);font-size:15px}
 .go{display:flex;gap:16px;flex-wrap:wrap;font-size:15px;align-items:baseline}
 @media(max-width:640px){.papers li{grid-template-columns:minmax(0,1fr)}section{padding:38px 0}}
 </style>
@@ -51,14 +53,15 @@ ul{list-style:none;margin:0;padding:0}
 <img src="juan-manfredi.jpg" width="640" height="426" alt="Juan Manfredi lecturing with both arms raised in front of a blackboard" style="flex:1 1 340px;width:100%;max-width:520px;height:auto;display:block">
 </div>
 </div>
-<nav aria-label="Sections"><div class="w go" style="padding-top:14px;padding-bottom:14px;font-size:17px;gap:8px 26px"><a href="#papers">Papers</a><a href="#lean">Lean formalizations</a><a href="#older">Notes and older work</a><a href="#radio">Amateur Radio</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Sections"><div class="w go" style="padding-top:14px;padding-bottom:14px;font-size:17px;gap:8px 26px"><a href="#papers">Papers</a><a href="#lean">Lean formalizations</a><a href="#older">Notes and older work</a><a href="#students">Students</a><a href="#radio">Amateur Radio</a><a href="#contact">Contact</a></div></nav>
 </header>
 
 <section>
 <div class="w">
 <h2>Research</h2>
 <p>The equations I study are elliptic and parabolic, of <i>p</i>-Laplacian type, including the case <i>p</i> = ∞, in Euclidean spaces, the Heisenberg group and other Carnot groups. I am interested in the regularity and the fine properties of their solutions, in viscosity solutions, and in asymptotic mean value formulas that connect them with stochastic games.</p>
-<p>I received my Ph.D. from Washington University in St. Louis in 1986, under Albert Baernstein II. I am a foreign member of the Royal Norwegian Society of Sciences and Letters, and I served as Pitt's vice provost for undergraduate studies from 2010 to 2017.</p>
+<p>I studied at the Universidad Complutense de Madrid and received my Ph.D. from Washington University in St. Louis in 1986, under Albert Baernstein II. I have been at Pitt since 1989. I chaired the Department of Mathematics from 2005 to 2007, and I was vice provost for undergraduate studies from 2010 to 2017.</p>
+<p>I have been a foreign member of the Royal Norwegian Society of Sciences and Letters since 2017. I received Pitt's Chancellor's Distinguished Teaching Award in 1994 and was a Taft Lecturer at the University of Cincinnati in 2024. I also served twice as a program officer for analysis at the National Science Foundation.</p>
 <p class="small">The lines behind the title are level lines of Aronsson's function <i>x</i><sup>4/3</sup> − <i>y</i><sup>4/3</sup>, which is infinity-harmonic in the plane.</p>
 </div>
 </section>
@@ -66,7 +69,7 @@ ul{list-style:none;margin:0;padding:0}
 <section id="papers" class="band">
 <div class="w">
 <h2>Papers</h2>
-<p>Papers on arXiv, newest first by date of submission, and then a few earlier ones. The complete list is on <a href="https://mathscinet.ams.org/mathscinet/search/publications.html?pg4=AUCN&amp;s4=manfredi%2C+j*&amp;co4=AND&amp;pg5=TI&amp;s5=&amp;co5=AND&amp;pg6=PC&amp;s6=&amp;co6=AND&amp;pg7=ALLF&amp;s7=&amp;co7=AND&amp;dr=all&amp;yrop=eq&amp;arg3=&amp;yearRangeFirst=&amp;yearRangeSecond=&amp;pg8=ET&amp;s8=All&amp;review_format=html&amp;Submit=Search">MathSciNet</a> (login needed).</p>
+<p>A selection, roughly newest first, with arXiv links where there is one. The complete list is on <a href="https://mathscinet.ams.org/mathscinet/search/publications.html?pg4=AUCN&amp;s4=manfredi%2C+j*&amp;co4=AND&amp;pg5=TI&amp;s5=&amp;co5=AND&amp;pg6=PC&amp;s6=&amp;co6=AND&amp;pg7=ALLF&amp;s7=&amp;co7=AND&amp;dr=all&amp;yrop=eq&amp;arg3=&amp;yearRangeFirst=&amp;yearRangeSecond=&amp;pg8=ET&amp;s8=All&amp;review_format=html&amp;Submit=Search">MathSciNet</a> (login needed).</p>
 
 <h3>2024 to 2026</h3>
 <ul class="papers">
@@ -77,38 +80,40 @@ ul{list-style:none;margin:0;padding:0}
 <li><div><b>A classical analysis counterpart of Viterbo's symplectic geometry proof of ABP in the plane</b><span>with Daniel Maienshein, 2026</span></div><div class="go"><a href="https://arxiv.org/abs/2605.12712">arXiv:2605.12712</a></div></li>
 <li><div><b>A note on the comparison principle for degenerate sub-elliptic equations</b><span>with Shirsho Mukherjee, preprint, 2026</span></div><div class="go"><a href="https://cvgmt.sns.it/paper/6291/">CVGMT</a><a href="https://github.com/na0b/c2compnd-lean">Lean</a></div></li>
 <li><div><b>Superposition property in disjoint variables for the infinity Laplace equation</b><span>with Qing Liu and Xiaodan Zhou, RIMS Kôkyûroku Bessatsu B99 (2026), 19–34</span></div><div class="go"><a href="https://arxiv.org/abs/2508.17106">arXiv:2508.17106</a><a href="https://github.com/na0b/superposition-lean">Lean</a></div></li>
-<li><div><b>Connections between coupling and Ishii–Lions methods for tug-of-war with noise stochastic games</b><span>with Riku Anttila and Mikko Parviainen, 2025</span></div><div class="go"><a href="https://arxiv.org/abs/2501.13897">arXiv:2501.13897</a></div></li>
+<li><div><b>BMO and gradient estimates for solutions of critical elliptic equations</b><span>with Y. W. Chen and D. Spector, Communications in Contemporary Mathematics, accepted 2025</span></div><div class="go"><a href="https://doi.org/10.1142/S021919972550097X">Journal</a></div></li>
+<li><div><b>Connections between coupling and Ishii–Lions methods for tug-of-war with noise stochastic games</b><span>with Riku Anttila and Mikko Parviainen, Advances in Nonlinear Analysis 15 (2026), 24 pp.</span></div><div class="go"><a href="https://arxiv.org/abs/2501.13897">arXiv:2501.13897</a></div></li>
 <li><div><b>Comparison principles for degenerate sub-elliptic equations in non-divergence form</b><span>with Shirsho Mukherjee, 2024, revised 2026</span></div><div class="go"><a href="https://arxiv.org/abs/2409.15144">arXiv:2409.15144</a><a href="https://github.com/na0b/compnd-lean">Lean</a></div></li>
 </ul>
 
 <h3>2018 to 2021</h3>
 <ul class="papers">
-<li><div><b>Asymptotic mean-value formulas for solutions of general second-order elliptic equations</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, 2021</span></div><div class="go"><a href="https://arxiv.org/abs/2108.05831">arXiv:2108.05831</a></div></li>
-<li><div><b>Convergence of natural <i>p</i>-means for the <i>p</i>-Laplacian in the Heisenberg group</b><span>with András Domokos, Diego Ricciotti and Bianca Stroffolini, 2021</span></div><div class="go"><a href="https://arxiv.org/abs/2106.13647">arXiv:2106.13647</a></div></li>
-<li><div><b>Estimates for the ∞-Laplacian relative to vector fields</b><span>with Fausto Ferrari, 2021</span></div><div class="go"><a href="https://arxiv.org/abs/2106.11183">arXiv:2106.11183</a></div></li>
-<li><div><b>Asymptotic mean value formulas for parabolic nonlinear equations</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, 2021</span></div><div class="go"><a href="https://arxiv.org/abs/2106.00659">arXiv:2106.00659</a></div></li>
-<li><div><b>A nonlinear mean value property for Monge–Ampère</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, 2020</span></div><div class="go"><a href="https://arxiv.org/abs/2006.10024">arXiv:2006.10024</a></div></li>
-<li><div><b>A discrete stochastic interpretation of the dominative <i>p</i>-Laplacian</b><span>with Karl K. Brustad and Peter Lindqvist, 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1809.00714">arXiv:1809.00714</a></div></li>
-<li><div><b>Convergence of dynamic programming principles for the <i>p</i>-Laplacian</b><span>with Félix del Teso and Mikko Parviainen, accepted in Advances in Calculus of Variations, arXiv 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1808.10154">arXiv:1808.10154</a></div></li>
-<li><div><b>Games for Pucci's maximal operators</b><span>with Pablo Blanc and Julio D. Rossi, 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1808.07763">arXiv:1808.07763</a></div></li>
-<li><div><b><i>C</i><sup>1,α</sup>-subelliptic regularity on SU(3) and compact, semi-simple Lie groups</b><span>with András Domokos, 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1808.07113">arXiv:1808.07113</a></div></li>
-<li><div><b>On <i>p</i>-harmonic measures in half spaces</b><span>with José G. Llorente, William C. Troy and Jang-Mei Wu, 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1807.10367">arXiv:1807.10367</a></div></li>
-<li><div><b>Rearrangements in Carnot groups</b><span>with Virginia N. Vera de Serio, 2018</span></div><div class="go"><a href="https://arxiv.org/abs/1805.10595">arXiv:1805.10595</a></div></li>
+<li><div><b>Asymptotic mean-value formulas for solutions of general second-order elliptic equations</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, Advanced Nonlinear Studies 22 (2022), 118–142</span></div><div class="go"><a href="https://arxiv.org/abs/2108.05831">arXiv:2108.05831</a></div></li>
+<li><div><b>Convergence of natural <i>p</i>-means for the <i>p</i>-Laplacian in the Heisenberg group</b><span>with András Domokos, Diego Ricciotti and Bianca Stroffolini, Nonlinear Analysis 223 (2022), 19 pp.</span></div><div class="go"><a href="https://arxiv.org/abs/2106.13647">arXiv:2106.13647</a></div></li>
+<li><div><b>Estimates for the ∞-Laplacian relative to vector fields</b><span>with Fausto Ferrari, Funkcialaj Ekvacioj 66 (2023), 45–70</span></div><div class="go"><a href="https://arxiv.org/abs/2106.11183">arXiv:2106.11183</a></div></li>
+<li><div><b>Asymptotic mean value formulas for parabolic nonlinear equations</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, Revista de la Unión Matemática Argentina 64 (2022), 137–164</span></div><div class="go"><a href="https://arxiv.org/abs/2106.00659">arXiv:2106.00659</a></div></li>
+<li><div><b>A nonlinear mean value property for Monge–Ampère</b><span>with Pablo Blanc, Fernando Charro and Julio D. Rossi, Journal of Convex Analysis 28 (2021), 1–33</span></div><div class="go"><a href="https://arxiv.org/abs/2006.10024">arXiv:2006.10024</a></div></li>
+<li><div><b>Random walks and random tug of war in the Heisenberg group</b><span>with Marta Lewicka and Diego Ricciotti, Mathematische Annalen 377 (2020), 797–846</span></div></li>
+<li><div><b>A discrete stochastic interpretation of the dominative <i>p</i>-Laplacian</b><span>with Karl K. Brustad and Peter Lindqvist, Differential and Integral Equations 33 (2020), 465–488</span></div><div class="go"><a href="https://arxiv.org/abs/1809.00714">arXiv:1809.00714</a></div></li>
+<li><div><b>Convergence of dynamic programming principles for the <i>p</i>-Laplacian</b><span>with Félix del Teso and Mikko Parviainen, Advances in Calculus of Variations 15 (2022), 191–212</span></div><div class="go"><a href="https://arxiv.org/abs/1808.10154">arXiv:1808.10154</a></div></li>
+<li><div><b>Games for Pucci's maximal operators</b><span>with Pablo Blanc and Julio D. Rossi, Journal of Dynamics and Games 6 (2019), 277–289</span></div><div class="go"><a href="https://arxiv.org/abs/1808.07763">arXiv:1808.07763</a></div></li>
+<li><div><b><i>C</i><sup>1,α</sup>-subelliptic regularity on SU(3) and compact, semi-simple Lie groups</b><span>with András Domokos, Analysis and Mathematical Physics 10 (2020), 32 pp.</span></div><div class="go"><a href="https://arxiv.org/abs/1808.07113">arXiv:1808.07113</a></div></li>
+<li><div><b>On <i>p</i>-harmonic measures in half spaces</b><span>with José G. Llorente, William C. Troy and Jang-Mei Wu, Annali di Matematica Pura ed Applicata 198 (2019), 1381–1405</span></div><div class="go"><a href="https://arxiv.org/abs/1807.10367">arXiv:1807.10367</a></div></li>
+<li><div><b>Rearrangements in Carnot groups</b><span>with Virginia N. Vera de Serio, Acta Mathematica Sinica (2019), 1115–1127</span></div><div class="go"><a href="https://arxiv.org/abs/1805.10595">arXiv:1805.10595</a></div></li>
 </ul>
 
 <h3>2007 to 2014</h3>
 <ul class="papers">
-<li><div><b>The obstacle problem for the <i>p</i>-Laplacian via optimal stopping of tug-of-war games</b><span>with Marta Lewicka, 2014</span></div><div class="go"><a href="https://arxiv.org/abs/1411.5421">arXiv:1411.5421</a></div></li>
-<li><div><b>Game theoretical methods in nonlinear PDEs</b><span>with Marta Lewicka, Bollettino dell'Unione Matematica Italiana, 2014</span></div><div class="go"><a href="https://arxiv.org/abs/1409.2925">arXiv:1409.2925</a></div></li>
-<li><div><b>An obstacle problem for tug-of-war games</b><span>with Julio D. Rossi and Stephanie J. Somersille, 2013</span></div><div class="go"><a href="https://arxiv.org/abs/1307.3838">arXiv:1307.3838</a></div></li>
-<li><div><b>Nonlinear elliptic partial differential equations and <i>p</i>-harmonic functions on graphs</b><span>with Adam M. Oberman and Alex P. Svirodov, 2012</span></div><div class="go"><a href="https://arxiv.org/abs/1212.0834">arXiv:1212.0834</a></div></li>
-<li><div><b>On the characterization of <i>p</i>-harmonic functions on the Heisenberg group by mean value properties</b><span>with Fausto Ferrari and Qing Liu, 2012</span></div><div class="go"><a href="https://arxiv.org/abs/1210.2881">arXiv:1210.2881</a></div></li>
-<li><div><b>On the horizontal mean curvature flow for axisymmetric surfaces in the Heisenberg group</b><span>with Fausto Ferrari and Qing Liu, Communications in Contemporary Mathematics 15 (2013)</span></div><div class="go"><a href="https://arxiv.org/abs/1210.1086">arXiv:1210.1086</a></div></li>
+<li><div><b>The obstacle problem for the <i>p</i>-Laplacian via optimal stopping of tug-of-war games</b><span>with Marta Lewicka, Probability Theory and Related Fields 167 (2017), 349–378</span></div><div class="go"><a href="https://arxiv.org/abs/1411.5421">arXiv:1411.5421</a></div></li>
+<li><div><b>Game theoretical methods in nonlinear PDEs</b><span>with Marta Lewicka, Bollettino dell'Unione Matematica Italiana 7 (2014), 211–216</span></div><div class="go"><a href="https://arxiv.org/abs/1409.2925">arXiv:1409.2925</a></div></li>
+<li><div><b>An obstacle problem for tug-of-war games</b><span>with Julio D. Rossi and Stephanie J. Somersille, Communications on Pure and Applied Analysis 14 (2015), 217–228</span></div><div class="go"><a href="https://arxiv.org/abs/1307.3838">arXiv:1307.3838</a></div></li>
+<li><div><b>Nonlinear elliptic partial differential equations and <i>p</i>-harmonic functions on graphs</b><span>with Adam M. Oberman and Alexander P. Sviridov, Differential and Integral Equations 28 (2015), 79–102</span></div><div class="go"><a href="https://arxiv.org/abs/1212.0834">arXiv:1212.0834</a></div></li>
+<li><div><b>On the characterization of <i>p</i>-harmonic functions on the Heisenberg group by mean value properties</b><span>with Fausto Ferrari and Qing Liu, Discrete and Continuous Dynamical Systems 34 (2014), 2779–2793</span></div><div class="go"><a href="https://arxiv.org/abs/1210.2881">arXiv:1210.2881</a></div></li>
+<li><div><b>On the horizontal mean curvature flow for axisymmetric surfaces in the Heisenberg group</b><span>with Fausto Ferrari and Qing Liu, Communications in Contemporary Mathematics 16 (2014), 41 pp.</span></div><div class="go"><a href="https://arxiv.org/abs/1210.1086">arXiv:1210.1086</a></div></li>
 <li><div><b>On the definition and properties of <i>p</i>-harmonious functions</b><span>with Mikko Parviainen and Julio D. Rossi, Annali della Scuola Normale Superiore di Pisa (5) 11 (2012), 215–241</span></div></li>
 <li><div><b>An asymptotic mean value characterization for <i>p</i>-harmonic functions</b><span>with Mikko Parviainen and Julio D. Rossi, Proceedings of the AMS 138 (2010), 881–889</span></div><div class="go"><a href="https://www.ams.org/journals/proc/2010-138-03/S0002-9939-09-10183-1">Journal</a></div></li>
-<li><div><b>Nonhomogeneous variational problems and quasi-minimizers on metric spaces</b><span>with Jasun Gong and Mikko Parviainen, 2010</span></div><div class="go"><a href="https://arxiv.org/abs/1008.4976">arXiv:1008.4976</a></div></li>
-<li><div><b><i>p</i>(<i>x</i>)-harmonic functions with unbounded exponent in a subdomain</b><span>with Julio D. Rossi and José Miguel Urbano, Annales de l'Institut Henri Poincaré, Analyse Non Linéaire</span></div><div class="go"><a href="https://arxiv.org/abs/0809.2731">arXiv:0809.2731</a></div></li>
-<li><div><b>Sharp global bounds for the Hessian on pseudo-Hermitian manifolds</b><span>with Sagun Chanillo, 2007</span></div><div class="go"><a href="https://arxiv.org/abs/0704.2833">arXiv:0704.2833</a></div></li>
+<li><div><b>Nonhomogeneous variational problems and quasi-minimizers on metric spaces</b><span>with Jasun Gong and Mikko Parviainen, Manuscripta Mathematica 137 (2012), 247–271</span></div><div class="go"><a href="https://arxiv.org/abs/1008.4976">arXiv:1008.4976</a></div></li>
+<li><div><b><i>p</i>(<i>x</i>)-harmonic functions with unbounded exponent in a subdomain</b><span>with Julio D. Rossi and José Miguel Urbano, Annales de l'Institut Henri Poincaré, Analyse Non Linéaire 26 (2009), 2581–2595</span></div><div class="go"><a href="https://arxiv.org/abs/0809.2731">arXiv:0809.2731</a></div></li>
+<li><div><b>Sharp global bounds for the Hessian on pseudo-Hermitian manifolds</b><span>with Sagun Chanillo, Applied and Numerical Harmonic Analysis, Birkhäuser (2010), 159–172</span></div><div class="go"><a href="https://arxiv.org/abs/0704.2833">arXiv:0704.2833</a></div></li>
 <li><div><b>Regularity results for quasilinear elliptic equations in the Heisenberg group</b><span>with Giuseppe Mingione, Mathematische Annalen 339 (2007), 485–544</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/manminApr07.pdf">PDF</a></div></li>
 </ul>
 
@@ -156,8 +161,8 @@ ul{list-style:none;margin:0;padding:0}
 <li><div><b>Regularity of <i>p</i>-harmonic functions in Euclidean spaces and Heisenberg groups</b><span>Talk in honor of Gunnar Aronsson, Linköping, October 2004</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/talks/linkoping.pdf">Slides</a></div></li>
 <li><div><b>Viscosity solutions of the <i>p</i>-Laplace equation</b><span>Talk at the EPSRC Gregynog workshop, 2002</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/talks/gregynog.pdf">Slides</a></div></li>
 <li><div><b>Mathematica notebooks</b><span>Jyväskylä Summer School, August 2005</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/notebook1.nb">Heisenberg</a><a href="https://sites.pitt.edu/~manfredi/notebook2.nb">Geodesics</a></div></li>
-<li><div><b>Note on a remarkable superposition for a nonlinear equation</b><span>with Peter Lindqvist, Proceedings of the AMS</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/jm-plfinalMar21Feb26.pdf">PDF</a></div></li>
-<li><div><b>Viscosity supersolutions of the evolutionary <i>p</i>-Laplace equation</b><span>with Peter Lindqvist</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/LMinfimalrevised.pdf">PDF</a></div></li>
+<li><div><b>Note on a remarkable superposition for a nonlinear equation</b><span>with Peter Lindqvist, Proceedings of the AMS 136 (2008), 133–140</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/jm-plfinalMar21Feb26.pdf">PDF</a></div></li>
+<li><div><b>Viscosity supersolutions of the evolutionary <i>p</i>-Laplace equation</b><span>with Peter Lindqvist, Differential and Integral Equations 20 (2007), 1303–1319</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/LMinfimalrevised.pdf">PDF</a></div></li>
 <li><div><b>The Neumann problem for the infinity Laplacian and the Monge–Kantorovich mass transfer problem</b><span>with Jesús García-Azorero, Ireneo Peral and Julio D. Rossi, Nonlinear Analysis 66 (2007), 349–366</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/GMPR21102005.pdf">PDF</a></div></li>
 <li><div><b>Subelliptic Cordes estimates in the Grushin plane</b><span>with Giuseppe Di Fazio, András Domokos and Maria Stella Fanciullo, Manuscripta Mathematica 120 (2006), 419–433</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/cordes12.pdf">PDF</a></div></li>
 <li><div><b>Subelliptic Cordes estimates</b><span>with András Domokos, Proceedings of the AMS 133 (2005), 1047–1056</span></div><div class="go"><a href="https://sites.pitt.edu/~manfredi/papers/DomokosManfrediPAMS.pdf">PDF</a></div></li>
@@ -165,10 +170,35 @@ ul{list-style:none;margin:0;padding:0}
 </div>
 </section>
 
-<section id="radio">
+<section id="students">
+<div class="w">
+<h2>Students and postdocs</h2>
+<h3 style="margin-top:0">Ph.D. students</h3>
+<ul class="people">
+<li>Behrooz Moosavi Ramezanzadeh<span>in progress</span></li>
+<li>Daniel Maienshein<span>2026</span></li>
+<li>Diego Ricciotti<span>2018, with Marta Lewicka</span></li>
+<li>Xiaodan Zhou<span>2016, with Piotr Hajłasz</span></li>
+<li>Alexander Sviridov<span>2011</span></li>
+<li>Robert Berry<span>2009</span></li>
+<li>Abebaw Tadesse<span>2006, with Christopher Lennard and Frank Beatrous</span></li>
+<li>András Domokos<span>2004</span></li>
+<li>Thomas J. Bieske<span>1999</span></li>
+</ul>
+<h3>Postdocs</h3>
+<ul class="people">
+<li>Shirsho Mukherjee<span>2022</span></li>
+<li>Qing Liu<span>2011 to 2014</span></li>
+<li>Mikko Parviainen<span>Fulbright, 2008 to 2009</span></li>
+</ul>
+</div>
+</section>
+
+<section id="radio" class="band">
 <div class="w">
 <h2>Amateur Radio</h2>
 <p>NA0B and W3YI, University of Pittsburgh Amateur Radio Club. <span lang="es">¡Saludos!</span></p>
+<p>I have been the club's faculty adviser since 2010. With Steve Jacobs I teach ECE 1475, a practicum on software defined radio. I was also faculty adviser for tracking the Artemis II mission, a contribution that NASA acknowledged.</p>
 </div>
 </section>
 
@@ -176,7 +206,7 @@ ul{list-style:none;margin:0;padding:0}
 <div class="w" style="padding-top:48px;padding-bottom:56px">
 <h2>Contact</h2>
 <p><a href="mailto:manfredi@pitt.edu">manfredi@pitt.edu</a><br>312 Thackeray Hall, Department of Mathematics<br>University of Pittsburgh, Pittsburgh, PA 15260</p>
-<p class="go"><a href="https://github.com/na0b">GitHub</a><a href="https://arxiv.org/search/math?searchtype=author&amp;query=Manfredi,+J+J">arXiv</a><a href="https://www.mathematics.pitt.edu/people/juan-j-manfredi">Pitt Mathematics</a></p></div>
+<p class="go"><a href="https://github.com/na0b">GitHub</a><a href="https://arxiv.org/search/math?searchtype=author&amp;query=Manfredi,+J+J">arXiv</a><a href="https://www.mathematics.pitt.edu/people/juan-j-manfredi">Pitt Mathematics</a><a href="https://orcid.org/0000-0003-3305-8535">ORCID</a></p></div>
 </footer>
 </body>
 </html>
